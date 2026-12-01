@@ -6,6 +6,7 @@ import {
   DEMO_VIDEO_URL, SEATS, seatById, validateLocalVideo
 } from "./reelHouseModel.mjs";
 import "./reel-house.css";
+import ReelScreeningDesk from "./ReelScreeningDesk.jsx";
 
 function ProjectedScreen({ videoElement, active }) {
   const [texture, setTexture] = useState(null);
@@ -275,6 +276,7 @@ export function ReelHouseXR({ onLeave }) {
         </div>
         <button type="button" className="reel-house-reset-seat" onClick={() => setSeatId(null)}>Back to lobby view</button>
       </div>
+      <ReelScreeningDesk />
       <div className="reel-house-player">
         <div className="reel-house-minor-head">
           <strong>Screening player · local controls</strong>
