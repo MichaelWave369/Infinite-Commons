@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { ThinkTankLocalHandoff } from "./ThinkTankLocalHandoff.jsx";
 import { ThinkTankReturnDesk } from "./ThinkTankReturnDesk.jsx";
+import { ConstructReceiptDesk } from "./ConstructReceiptDesk.jsx";
 import {
   COUNCIL_CHAMBERS, CHAMBER_REVIEW_MAX_LENGTH,
   beginChamber, hearChamberSeat, submitChamberReview,
@@ -258,6 +259,7 @@ export function NestedCouncilChambers() {
       </p>
       <ThinkTankLocalHandoff suggestedDirective={sessions?.inquiry?.agenda ?? agenda} />
       <ThinkTankReturnDesk />
+      <ConstructReceiptDesk />
     </section>
   );
 }
